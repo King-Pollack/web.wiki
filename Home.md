@@ -4,6 +4,7 @@
 - Branch
   - issue 에서 브랜치 생성 후 사용 <br>
 ![image](https://github.com/King-Pollack/web/assets/119172260/6f36d10e-950d-4c16-9d8c-5d7af59d1c0b)
+  - issue 에서 is-as, to-be 사용
 
 
 - PR
